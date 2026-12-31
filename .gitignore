@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+app/data/embedding_cache.json
+*.py[cod]
+
+# Scratch report-generation assets & IDE/OS junk
+tmp/
+.vscode/
+.DS_Store
+Thumbs.db

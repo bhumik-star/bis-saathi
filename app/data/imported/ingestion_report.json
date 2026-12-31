@@ -1,0 +1,19 @@
+{
+  "status": "staged_for_review",
+  "standards_received": 100,
+  "navigator_records_received": 48,
+  "decision_tree_nodes": 3,
+  "evaluation_benchmarks_received": 40,
+  "standards_with_cross_file_conflicts": 24,
+  "review_status_counts": {
+    "needs_review": 24,
+    "candidate_unverified": 76
+  },
+  "live_retrieval_enabled": false,
+  "training_enabled": false,
+  "outputs": [
+    "candidate_standards.json",
+    "scheme_decision_tree.json",
+    "evaluation_benchmarks.json"
+  ]
+}

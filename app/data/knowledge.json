@@ -1,0 +1,26 @@
+[
+  {
+    "id":"bis-role","topic":"BIS and the standards ecosystem","title":"BIS: national standards body and its functions","summary":"The Bureau of Indian Standards (BIS) is India's National Standards Body. Its work includes developing and publishing Indian Standards, conformity assessment, laboratory recognition, hallmarking, consumer empowerment, and quality assurance capacity building.","keywords":["BIS","role","standards body","what is BIS","functions"],"url":"https://www.bis.gov.in/?lang=en","source_type":"BIS overview"
+  },
+  {
+    "id":"voluntary-mandatory","topic":"Standards and regulation","title":"Voluntary standards and compulsory compliance","summary":"BIS states that its certification scheme is generally voluntary. The Central Government can make compliance compulsory for specified products through Quality Control Orders (QCOs). Whether a product is covered depends on the current applicable order and its scope, dates, amendments, and exemptions.","keywords":["mandatory","compulsory","voluntary","QCO","quality control order","product coverage"],"url":"https://www.bis.gov.in/product-certification/product-certification-overview/?lang=en","source_type":"BIS product certification overview"
+  },
+  {
+    "id":"licence-process","topic":"Product certification","title":"High-level steps to apply for a BIS product licence","summary":"BIS's guidance starts with identifying the Indian Standard relevant to the product. The manufacturer then reviews the relevant requirements and prepares manufacturing infrastructure, process controls, quality control, and testing capabilities. BIS describes assessment of these capabilities and product conformity testing as part of the licence process. Exact requirements and routes depend on the product and scheme.","keywords":["apply","licence","license","manufacturer","product certification","process","testing"],"url":"https://www.bis.gov.in/apply-for-a-license/?lang=en","source_type":"BIS application guidance"
+  },
+  {
+    "id":"find-standard","topic":"Finding Indian Standards","title":"How to identify the relevant Indian Standard","summary":"BIS advises applicants to identify the Indian Standard for the product first and provides product search guidance through its official portals. A product name alone may not be enough: intended use, material, performance characteristics, and product scope can affect which standard applies. Confirm the current edition and amendments in BIS systems.","keywords":["find","search","identify","standard number","IS number","product","which standard"],"url":"https://www.bis.gov.in/apply-for-a-license/?lang=en","source_type":"BIS application guidance"
+  },
+  {
+    "id":"scheme-i","topic":"Conformity assessment","title":"Scheme I and the Standard Mark","summary":"BIS describes Scheme I as a product certification scheme for use of the Standard Mark. Licence decisions involve assessment and evidence of conformity against the relevant Indian Standard. The applicable scheme, marking permissions, surveillance, and conditions must be confirmed for the specific product and current BIS guidance.","keywords":["Scheme I","ISI mark","standard mark","conformity assessment","surveillance"],"url":"https://www.bis.gov.in/product-certification/product-certification-process/?lang=en","source_type":"BIS certification process"
+  },
+  {
+    "id":"hallmarking","topic":"Hallmarking","title":"What hallmarking means","summary":"BIS describes hallmarking as determination and official recording of the proportionate precious-metal content in articles. BIS operates hallmarking for gold and silver in India. Coverage and current obligations are order-dependent; check the current BIS order and amendments before making a compliance decision.","keywords":["hallmark","gold","silver","jewellery","jewelry","purity","fineness"],"url":"https://www.bis.gov.in/hallmarking-overview/?lang=en","source_type":"BIS hallmarking overview"
+  },
+  {
+    "id":"consumer-check","topic":"Consumer guidance","title":"Consumer checks for hallmarked jewellery","summary":"BIS provides consumer information about hallmarking and checking hallmark details, including the HUID feature described in its guidance. For a current verification method or a concern about an article, consult BIS's official consumer resources or BIS Care app information; this assistant cannot authenticate an item.","keywords":["consumer","HUID","verify","jewellery","hallmarked","check hallmark"],"url":"https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq/?lang=en","source_type":"BIS hallmarking FAQ"
+  },
+  {
+    "id":"standard-text","topic":"Using standards responsibly","title":"Accessing and interpreting a standard","summary":"A short public summary cannot replace the full Indian Standard. Check the official BIS Know Your Standard portal for the current edition, amendments, scope, and availability. For technical or legal interpretation, use the standard itself and seek qualified guidance or BIS clarification as appropriate.","keywords":["full text","edition","amendment","interpretation","purchase","download","standard text"],"url":"https://www.bis.gov.in/know-your-standard/?lang=en","source_type":"BIS Know Your Standard portal"
+  }
+]

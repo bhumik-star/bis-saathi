@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>BIS Saathi - Standards, made clearer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css?v=7">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/">
+    <span class="brand-mark">B</span>
+    <div class="brand-name">
+      <span class="wordmark">BIS <b>SAATHI</b></span>
+      <span class="tagline">Independent Standards Assistant</span>
+    </div>
+  </a>
+</header>
+
+<main class="main-panel">
+  <div class="intro">
+    <div class="eyebrow"><span class="spark">✦</span> BIS &amp; INDIAN STANDARDS</div>
+    <h1>Ask a question.<br><em>Get a clearer answer.</em></h1>
+    <p class="lede">Explore Indian Standards, certification routes, and imported BIS references with source links.</p>
+
+    <form id="standardSearchForm" class="standard-search">
+      <label for="standardSearch">Search the standards catalogue</label>
+      <div>
+        <input id="standardSearch" placeholder="Product, material, or IS number" maxlength="120">
+        <button type="submit">Search</button>
+      </div>
+      <p>Imported catalogue entries may be unverified. Confirm current requirements with BIS.</p>
+      <div id="searchResults" aria-live="polite"></div>
+    </form>
+  </div>
+
+  <section class="chat-card">
+    <div class="chat-header">
+      <div class="online-dot" aria-hidden="true"></div>
+      <div class="chat-header-info">
+        <b>BIS Saathi</b>
+        <span>Indian Standards Information Assistant</span>
+      </div>
+      <div class="mode-toggle-group" role="radiogroup" aria-label="Answering mode">
+        <button type="button" id="modeGeminiBtn" class="mode-toggle-btn active" role="radio" aria-checked="true" title="Gemini mode: query understanding and answer phrasing grounded in local JSON records">
+          <span class="mode-icon">✦</span> Gemini
+        </button>
+        <button type="button" id="modeLocalBtn" class="mode-toggle-btn" role="radio" aria-checked="false" title="Local notes mode: answers strictly from local records with zero external calls">
+          <span class="mode-icon">▤</span> Local notes
+        </button>
+      </div>
+      <button id="clearBtn" class="clear-btn" title="Start over" aria-label="Reset conversation">↻</button>
+    </div>
+
+    <div id="modeStatusBanner" class="mode-status-banner" aria-live="polite">
+      <span class="mode-status-badge" id="modeActiveBadge">Gemini mode active</span>
+      <span class="mode-status-text" id="modeActiveDetail">Uses Gemini for query understanding, grounded strictly in retrieved local JSON records.</span>
+    </div>
+
+    <div id="messages" class="messages" role="log" aria-live="polite">
+      <div class="message assistant">
+        <div class="avatar">B</div>
+        <div class="bubble">
+          <div class="bubble-label" id="starterBubbleLabel">BIS SAATHI <span>· SOURCE-ASSISTED</span></div>
+          <p>Namaste! I can help explore Indian Standards and BIS services using the available reference collection.</p>
+          <p>Try asking:</p>
+          <div class="starter-row">
+            <button class="starter" data-prompt="Is BIS certification always mandatory?">Is certification always mandatory?</button>
+            <button class="starter" data-prompt="How do I find the right Indian Standard for a product?">How do I find a standard?</button>
+            <button class="starter" data-prompt="What does BIS hallmarking mean?">What is hallmarking?</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <form id="chatForm" class="composer">
+      <textarea id="messageInput" rows="1" placeholder="Type your question…" maxlength="1500" aria-label="Type your question"></textarea>
+      <button class="send" aria-label="Send message">↑</button>
+      <div class="composer-meta">Independent information · Verify current requirements with BIS</div>
+    </form>
+  </section>
+
+  <div class="bottom-note">
+    BIS Saathi is an independent information service and is not an official BIS service, endorsement, or compliance advice.
+    <a href="https://www.bis.gov.in/?lang=en" target="_blank" rel="noopener noreferrer">Visit BIS ↗</a>
+  </div>
+</main>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="/static/app.js?v=7"></script>
+</body>
+</html>
